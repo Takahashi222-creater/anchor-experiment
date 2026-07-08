@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: anchor-experiment
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: otree prodserver1of2
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: OTREE_ADMIN_PASSWORD
+        value: change-me
+      - key: ALLOWED_HOSTS
+        value: "*"

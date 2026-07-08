@@ -1,0 +1,12 @@
+{% extends "global/Page.html" %}
+{% block content %}
+
+<h3>実験結果</h3>
+
+<p><strong>提示された参考値：</strong>{{ anchor }}</p>
+
+<p><strong>あなたの推定値：</strong>{{ estimate }}%</p>
+
+{{ next_button }}
+
+{% endblock %}
